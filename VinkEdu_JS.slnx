@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="VinkEdu.Application/VinkEdu.Application.csproj" />
+  <Project Path="VinkEdu.Domain/VinkEdu.Domain.csproj" />
+  <Project Path="VinkEdu.Infrastructure/VinkEdu.Infrastructure.csproj" />
+  <Project Path="VinkEdu.Pruebas/VinkEdu.Pruebas.csproj" />
+  <Project Path="VinkEdu.Web/VinkEdu.Web.csproj" />
+  <Project Path="VinkEdu_JS/VinkEdu.Desktop.csproj" />
+</Solution>
